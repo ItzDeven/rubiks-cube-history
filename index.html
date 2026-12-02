@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The History of the Rubik's Cube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="cube-icon"></div>
+            <h1>Rubik's History</h1>
+        </div>
+    </header>
+
+    <main>
+        <!-- Timeline Section -->
+        <section id="timeline-section">
+            <h2>The Journey of the Cube</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>1974: The Invention</h3>
+                    <p>Ernő Rubik creates the first prototype in Budapest, seeking to help students understand 3D geometry.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1980s: Global Phenomenon</h3>
+                    <p>The 'Magic Cube' becomes a worldwide sensation, sparking a massive craze in homes and schools.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Modern Era: Speedcubing</h3>
+                    <p>Professional competitions (WCA) and advanced mechanisms turn cubing into a high-speed sport.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Variants Section -->
+        <section id="variants-section">
+            <h2>Cube Variants</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>2x2</h3>
+                    <p>The Pocket Cube: Simpler, but still challenging!</p>
+                </div>
+                <div class="card">
+                    <h3>3x3</h3>
+                    <p>The Classic: The standard that started it all.</p>
+                </div>
+                <div class="card">
+                    <h3>4x4</h3>
+                    <p>The Rubik's Revenge: Adds a layer of complexity.</p>
+                </div>
+                <div class="card">
+                    <h3>Pyraminx</h3>
+                    <p>A tetrahedron-shaped puzzle for geometric fun.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section">
+            <h2>Test Your Knowledge</h2>
+            <div id="quiz-container" class="card">
+                <div id="question-area">
+                    <p id="question-text">Loading question...</p>
+                    <div id="options-container"></div>
+                </div>
+                <div id="result-area" class="hidden">
+                    <h3>Quiz Complete!</h3>
+                    <p id="score-text"></p>
+                    <button onclick="resetQuiz()">Try Again</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rubik's History Fan Site</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
